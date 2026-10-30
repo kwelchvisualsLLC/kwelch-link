@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KWelchVisuals — Book + Partner</title>
+<meta name="description" content="Cinematic video + photo in the Bay Area. Book a shoot, or partner on recurring content for schools, districts, and brands. Featured in The Fader, XXL, and the New York Times.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0A0A; --panel:#121212; --edge:#262626;
+    --gold:#C9A84C; --gold-soft:#e4c979;
+    --paper:#F5F5F5; --dim:#9a9a9a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--ink); color:var(--paper);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    min-height:100dvh; line-height:1.5;
+    padding:
+      max(28px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+      max(40px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+    display:flex; justify-content:center;
+    background-image:radial-gradient(120% 60% at 50% 0%, rgba(201,168,76,.10), transparent 60%);
+  }
+  .wrap{width:100%; max-width:440px; display:flex; flex-direction:column; align-items:center}
+
+  .mono{
+    width:68px; height:68px; display:grid; place-items:center;
+    border:1.5px solid var(--gold); border-radius:16px;
+    font-family:'Oswald',sans-serif; font-weight:700; font-size:26px; color:var(--gold);
+    letter-spacing:1px; box-shadow:0 0 30px rgba(201,168,76,.22);
+  }
+  h1{
+    font-family:'Oswald',sans-serif; font-weight:700; font-size:30px;
+    letter-spacing:2px; margin-top:18px; text-transform:uppercase;
+  }
+  h1 .v{color:var(--gold)}
+  .name{color:var(--dim); font-size:14px; margin-top:4px; letter-spacing:.3px}
+  .tag{
+    text-align:center; font-size:15px; color:var(--paper); margin-top:14px; max-width:360px;
+  }
+  .press{
+    display:flex; align-items:center; gap:10px; margin-top:16px;
+    font-family:'Oswald',sans-serif; font-size:12px; letter-spacing:2px;
+    color:var(--gold-soft); text-transform:uppercase;
+  }
+  .press span{opacity:.45; font-size:9px}
+
+  .links{width:100%; margin-top:30px; display:flex; flex-direction:column; gap:13px}
+  a.btn{
+    display:flex; flex-direction:column; gap:3px; text-decoration:none;
+    background:var(--panel); border:1px solid var(--edge); border-radius:14px;
+    padding:16px 18px; color:var(--paper); transition:border-color .18s, transform .08s, background .18s;
+  }
+  a.btn:active{transform:scale(.99)}
+  a.btn .t{font-family:'Oswald',sans-serif; font-weight:600; font-size:17px; letter-spacing:.5px}
+  a.btn .s{font-size:12.5px; color:var(--dim)}
+  a.btn:hover{border-color:var(--gold)}
+
+  a.primary{
+    background:linear-gradient(180deg, var(--gold-soft), var(--gold));
+    border-color:var(--gold); color:#1a1405;
+    box-shadow:0 10px 30px -10px rgba(201,168,76,.5);
+  }
+  a.primary .t{color:#160f00; font-size:19px}
+  a.primary .s{color:#3d3105}
+  a.primary:hover{border-color:#fff}
+
+  .foot{margin-top:26px; display:flex; flex-direction:column; align-items:center; gap:10px}
+  .foot a{color:var(--dim); text-decoration:none; font-size:13px}
+  .foot a:hover{color:var(--gold)}
+  .social{display:flex; gap:18px}
+  .loc{font-size:12px; color:#6a6a6a; letter-spacing:.3px}
+  .copyrow{display:flex; align-items:center; gap:8px; font-size:12.5px; color:var(--dim)}
+  .copyrow button{
+    background:none; border:1px solid var(--edge); color:var(--dim);
+    border-radius:8px; padding:3px 9px; font-size:11px; cursor:pointer; font-family:inherit;
+  }
+  .copyrow button:hover{border-color:var(--gold); color:var(--gold)}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="mono">KW</div>
+    <h1>KWelch<span class="v">Visuals</span></h1>
+    <div class="name">Keith Welch Jr · Director &amp; Cinematographer</div>
+    <p class="tag">Cinematic video &amp; photo in the Bay Area — and recurring content partnerships for schools, districts &amp; brands.</p>
+    <div class="press">The Fader <span>◆</span> XXL <span>◆</span> New York Times</div>
+
+    <nav class="links">
+      <a class="btn primary" href="https://calendly.com/kwelchvisuals/photo-shoot" target="_blank" rel="noopener">
+        <span class="t">📸 Book a Shoot</span>
+        <span class="s">Instant booking · photo &amp; video · 1–3 hr coverage</span>
+      </a>
+
+      <a class="btn" href="mailto:Info@kwelchvisuals.com?subject=District%20Storytelling%20Partnership&body=Hi%20Keith%2C%20I%27d%20like%20to%20talk%20about%20an%20ongoing%20content%20partnership%20for%20our%20school%2Fdistrict.">
+        <span class="t">🏛️ Schools &amp; Districts</span>
+        <span class="s">5× national NSPRA-winning storytelling · recurring partnerships</span>
+      </a>
+
+      <a class="btn" href="mailto:Info@kwelchvisuals.com?subject=Brand%20Partnership%20%2F%20Retainer&body=Hi%20Keith%2C%20I%27d%20like%20to%20talk%20about%20a%20brand%20partnership%2Fretainer.">
+        <span class="t">💼 Brands &amp; Retainers</span>
+        <span class="s">Monthly content for brands · 136K IG · 60K YouTube</span>
+      </a>
+
+      <a class="btn" href="https://youtu.be/bKtKtC1ORg0" target="_blank" rel="noopener">
+        <span class="t">🎬 See the Work</span>
+        <span class="s">Watch the reel</span>
+      </a>
+    </nav>
+
+    <div class="foot">
+      <div class="copyrow">
+        <span id="email">Info@kwelchvisuals.com</span>
+        <button id="copy" type="button">Copy</button>
+      </div>
+      <div class="social">
+        <a href="https://instagram.com/kwelchvisuals" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/@kwelchvisuals" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <div class="loc">📍 Fairfield · Bay Area, California</div>
+    </div>
+  </main>
+<script>
+  (function(){
+    var b=document.getElementById('copy');
+    if(!b)return;
+    b.addEventListener('click',function(){
+      var t='Info@kwelchvisuals.com';
+      try{
+        navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1400);},sel);
+      }catch(e){sel();}
+      function sel(){
+        var r=document.createRange();r.selectNode(document.getElementById('email'));
+        var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
